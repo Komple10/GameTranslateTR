@@ -1,0 +1,1 @@
+"""GameTranslateTR otomatik test paketi."""
